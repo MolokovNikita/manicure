@@ -1,0 +1,71 @@
+{
+  "virtual_try_on": [
+    {
+      "try_on_id": 35,
+      "client_id": 4,
+      "design_id": 23,
+      "hand_photo_id": 5,
+      "result_photo_url": "/uploads/tryon_1763842284736_4.jpg",
+      "processing_time_ms": 835,
+      "client_rating": null,
+      "notes": null,
+      "saved_to_history": false,
+      "created_at": "2025-11-22T20:11:25.571Z"
+    },
+    {
+      "try_on_id": 36,
+      "client_id": 4,
+      "design_id": 26,
+      "hand_photo_id": 5,
+      "result_photo_url": "/uploads/tryon_1763842297326_4.jpg",
+      "processing_time_ms": 888,
+      "client_rating": null,
+      "notes": null,
+      "saved_to_history": false,
+      "created_at": "2025-11-22T20:11:38.214Z"
+    }
+  ],
+  "hand_photos": [
+    {
+      "hand_photo_id": 1,
+      "client_id": 1,
+      "photo_url": "/uploads/photo-1763585807311-651054874.png",
+      "hand_position": "palm_forward",
+      "lighting_condition": null,
+      "is_active": true,
+      "skin_tone_hex": null,
+      "uploaded_at": "2025-11-19T20:56:47.313Z"
+    },
+    {
+      "hand_photo_id": 2,
+      "client_id": 1,
+      "photo_url": "/uploads/photo-1763586023977-174031278.png",
+      "hand_position": "palm_forward",
+      "lighting_condition": null,
+      "is_active": true,
+      "skin_tone_hex": null,
+      "uploaded_at": "2025-11-19T21:00:23.978Z"
+    },
+    {
+      "hand_photo_id": 3,
+      "client_id": 2,
+      "photo_url": "/uploads/photo-1763588694088-407641191.png",
+      "hand_position": "palm_forward",
+      "lighting_condition": null,
+      "is_active": true,
+      "skin_tone_hex": null,
+      "uploaded_at": "2025-11-19T21:44:54.089Z"
+    },
+    {
+      "hand_photo_id": 5,
+      "client_id": 4,
+      "photo_url": "/uploads/photo-1763832865856-42461913.jpeg",
+      "hand_position": "palm_forward",
+      "lighting_condition": null,
+      "is_active": true,
+      "skin_tone_hex": null,
+      "uploaded_at": "2025-11-22T17:34:25.858Z"
+    }
+  ],
+  "exported_at": "2025-11-23T09:29:11.216Z"
+}
